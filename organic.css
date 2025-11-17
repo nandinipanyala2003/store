@@ -1,0 +1,58 @@
+* {
+    font-family: sans-serif;
+}
+.navbar{
+    background-color: orange;
+}
+.nav-item .nav-link{
+    color: white;
+    font-weight: bold;
+}
+#home{
+    background-image: url(https://sprayfreefarmacy.com/cdn/shop/files/Organic-Small-Fruit-Veg-Box-Home-Delivery-Brisbane-Gold-Coast.jpg?v=1734402441);
+    width: 100vw;
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.homeheading h1{
+    color: white;
+    font-size: 50px;   
+}
+.d-block {
+    aspect-ratio: 2/1;
+}
+.aboutcontent h3{
+    color: orange;
+}
+.fruits{
+    width: 70%;
+    aspect-ratio: 3/3;
+}
+.input-group .input-group-text{
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+#footer{
+    background-color: orange;
+}
+#footer h4{
+    color: green;
+}
+#footer p{
+    color: white;
+}
+.logo2{
+    display: flex;
+    flex-direction:row;
+    margin-left:85%;
+    gap: 4px;;
+}
+.logoo2 img{
+    width:25px;
+    border-radius: 35px;
+
+}
